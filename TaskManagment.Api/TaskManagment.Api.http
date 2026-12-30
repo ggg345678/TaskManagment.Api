@@ -1,0 +1,19 @@
+@TaskManagment.Api_HostAddress = https://localhost:7245
+
+
+GET {{TaskManagment.Api_HostAddress}}/api/tasks/completed
+
+###
+POST {{TaskManagment.Api_HostAddress}}/api/tasks
+Content-Type: application/json
+
+{ "title": "Learn REST", "priority": "High" }
+
+###
+PUT {{TaskManagment.Api_HostAddress}}/api/tasks/20
+Content-Type: application/json
+ 
+{ "title": "Build the API", "isCompleted": true, "priority": "High" }
+ 
+###
+DELETE {{TaskManagment.Api_HostAddress}}/api/tasks/18
